@@ -1,0 +1,14 @@
+Verilog single cycle CPU project
+
+src --> all source code
+sim --> all testbenches
+build --> build in this directory
+docs --> reference materials etc
+
+Important for Make:
+    'winget install GnuWin32.Make'
+    find the location of its /bin, and add it to environment variables path
+
+Also make sure you have icarus verilog stuff
+
+Now u can run --> 'make clean', 'make regfile', etc
