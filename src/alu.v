@@ -11,7 +11,7 @@ module alu
     input logic [3:0] ALUControl,
 
     output logic [31:0] ALUResult,
-    output logic Zero,
+    output logic Zero
     
 );  
     localparam OP_ADD = 4'b0000;
